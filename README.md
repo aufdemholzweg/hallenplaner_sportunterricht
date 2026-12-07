@@ -1,5 +1,22 @@
 Masterprompt des Sporthallenplaners mit ChatGPT
 
+
+Empfohlene weitere Entwicklung
+Für den Sporthallenplaner würde ich folgende Reihenfolge vorsehen:
+Version	Schwerpunkt
+1.6.4	Aktueller Entwicklungsstand
+1.7	Einstellbare Hallengröße und Bemaßungswerkzeug
+1.8	Verbesserte Stapel- und Auflagefunktion
+1.9	Gruppieren, Kopieren und Sperren von Geräten
+2.0	Eigene Personenbibliothek und verbesserte Touchbedienung
+2.1	Individuell einstellbare Gerätehöhen
+2.2	Automatische Gerätelisten und Stationskarten
+
+Besonders interessant für deinen Unterricht wäre die automatische Geräteliste. Wenn du einen Hallenaufbau für einen Unterrichtsbesuch erstellt hast, könnte das Programm automatisch ausgeben, wie viele Turnbänke, Matten, Kästen, Hütchen und weitere Geräte benötigt werden. Diese Liste könnten die Schüler unmittelbar für den Aufbau verwenden.
+
+
+
+
 # Masterprompt – Sporthallenplaner 1.6.4
 
 ## 1. Rolle und Auftrag
